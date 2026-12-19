@@ -1,0 +1,11 @@
+﻿{
+    "schema_version":  null,
+    "engine":  null,
+    "fallback":  null,
+    "note":  null,
+    "kokoro":  null,
+    "sapi":  null,
+    "whisper":  null,
+    "overlay":  null,
+    "post_process":  null
+}

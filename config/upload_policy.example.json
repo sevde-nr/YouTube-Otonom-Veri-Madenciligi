@@ -1,0 +1,12 @@
+﻿{
+    "schema_version":  null,
+    "note":  null,
+    "oauth":  null,
+    "private_integration_test":  null,
+    "autonomous_private_upload":  null,
+    "public_publish":  null,
+    "metadata":  null,
+    "upload":  null,
+    "schedule":  null,
+    "upload_queue":  null
+}

@@ -1,0 +1,18 @@
+﻿{
+    "schema_version":  null,
+    "note":  null,
+    "server":  null,
+    "launch_mode":  null,
+    "install_dir":  null,
+    "python":  null,
+    "main_py":  null,
+    "extra_model_paths_config":  null,
+    "models_root":  null,
+    "models_root_note":  null,
+    "desktop_exe":  null,
+    "ready_timeout_seconds":  null,
+    "models_grace_seconds":  null,
+    "poll_seconds":  null,
+    "close_after_run":  null,
+    "required_workflows":  null
+}

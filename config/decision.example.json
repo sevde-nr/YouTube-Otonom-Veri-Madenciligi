@@ -1,0 +1,11 @@
+﻿{
+    "schema_version":  null,
+    "topics":  null,
+    "duration_bands":  null,
+    "model_prior_strength":  null,
+    "own_channel_feedback_allowed":  null,
+    "min_own_outcomes":  null,
+    "note":  null,
+    "learned_mode":  null,
+    "learned_mode_note":  null
+}

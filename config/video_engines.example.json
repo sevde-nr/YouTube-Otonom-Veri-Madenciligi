@@ -1,0 +1,10 @@
+﻿{
+    "schema_version":  null,
+    "default_engine":  null,
+    "max_attempts_per_scene":  null,
+    "default_negative_prompt":  null,
+    "engines":  null,
+    "image_engine":  null,
+    "recovery":  null,
+    "fallback":  null
+}

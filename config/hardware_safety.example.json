@@ -1,0 +1,10 @@
+﻿{
+    "schema_version":  null,
+    "note":  null,
+    "enabled":  null,
+    "interval_seconds":  null,
+    "gpu":  null,
+    "sensor_unavailable":  null,
+    "cpu":  null,
+    "timeline_max_samples":  null
+}
