@@ -1,10 +1,85 @@
-﻿{
-    "schema_version":  null,
-    "default_engine":  null,
-    "max_attempts_per_scene":  null,
-    "default_negative_prompt":  null,
-    "engines":  null,
-    "image_engine":  null,
-    "recovery":  null,
-    "fallback":  null
+{
+  "schema_version": 1,
+  "default_engine": "ltx_i2v",
+  "max_attempts_per_scene": 3,
+  "default_negative_prompt": "text, letters, captions, watermark, logo, distortion, warped geometry, duplicates, extra limbs, flicker, fast cuts",
+  "engines": {
+    "ltx_i2v": {
+      "workflow": "workflows/ltx_i2v_576x1024.json",
+      "params": {
+        "width": 576,
+        "height": 1024,
+        "frames": 81,
+        "fps": 16,
+        "steps": 8,
+        "cfg": 1.0
+      },
+      "measured_seconds_per_clip": 42.28,
+      "measurement_source": "experiments/ltx_vertical_81frames/test_report.json (eski proje, 576x1024, 8 adim; guncel sistemde dogrulanmadi)"
+    },
+    "wan_i2v": {
+      "workflow": "workflows/wan_i2v.json",
+      "params": {
+        "frames": 81,
+        "fps": 16
+      },
+      "measured_seconds_per_clip": 3262.66,
+      "measurement_source": "experiments/wan_81frames/test_report.json (eski proje); varsayilan yapilamaz",
+      "note": "Wan cozunurluk/uzunluk workflow icinde sabit; 17 bunlari degistirmez."
+    },
+    "procedural": {
+      "type": "procedural",
+      "renderer": "src/29_procedural_engine.py",
+      "params": {
+        "width": 576,
+        "height": 1024,
+        "frames": 81,
+        "fps": 16
+      },
+      "measured_seconds_per_clip": null,
+      "note": "CPU uzerinde NumPy+FFmpeg ile fiziksel olarak tutarli geometri/isik (yorunge, evre, tutulma, sinyal). VRAM kullanmaz; kaynak gorsel gerekmez. Sahne plani 'engine': 'procedural' ile secer."
+    },
+    "camera_move": {
+      "type": "image_motion",
+      "renderer": "src/30_camera_motion.py",
+      "params": {
+        "width": 576,
+        "height": 1024,
+        "frames": 81,
+        "fps": 16,
+        "zoom": 1.18,
+        "pan": 0.07
+      },
+      "measured_seconds_per_clip": null,
+      "note": "CPU; onayli FLUX gorseli uzerinde yumusak sanal kamera hareketi (yaklasma/yatay kaydirma/uzaklasma). Uretilmis icerik eklemez; isik kaynak gorselle aynidir. Yalniz yedek motor olarak (fallback) kullanilir; klip QA esikleri ayni."
+    }
+  },
+  "image_engine": {
+    "workflow": "workflows/flux_schnell_t2i.json",
+    "width": 576,
+    "height": 1024,
+    "note": "13_visual_asset_generator.py --workflow workflows/flux_schnell_t2i.json --width 576 --height 1024"
+  },
+  "recovery": {
+    "note": "Basarisiz LTX denemesinden sonra yalniz seed degil, nedene gore sinirli duzeltme (25_scene_qa.recovery_for). Deneme sayisi max_attempts_per_scene ile sinirli.",
+    "motion_img_compression": [
+      45,
+      55
+    ],
+    "dark_input_gamma": [
+      1.3,
+      1.5
+    ]
+  },
+  "fallback": {
+    "enabled": true,
+    "note": "Bir sahne asil motorla max_attempts_per_scene denemede QA'yi gecemezse yalniz O SAHNE icin sinirli sayida alternatif yontem denenir. Basarili sahneler korunur, QA esikleri degismez; rapora engine + fallback kaydi yazilir.",
+    "after_exhausted": {
+      "ltx_i2v": "camera_move",
+      "wan_i2v": "camera_move"
+    },
+    "on_image_rejected": "fallback_procedural",
+    "max_attempts": 2
+  },
+  "_ornek_notu": "Guvenli ornek yapilandirma: kimlik/onay alanlari maskelenmis, API toplama ve yukleme kapali. Gercek kullanimda config/video_engines.json olarak kopyalanip yerel onaylarla doldurulur."
 }

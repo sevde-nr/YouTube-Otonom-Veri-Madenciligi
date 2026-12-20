@@ -1,11 +1,49 @@
-﻿{
-    "schema_version":  null,
-    "engine":  null,
-    "fallback":  null,
-    "note":  null,
-    "kokoro":  null,
-    "sapi":  null,
-    "whisper":  null,
-    "overlay":  null,
-    "post_process":  null
+{
+  "schema_version": 1,
+  "engine": "kokoro",
+  "fallback": [
+    "sapi"
+  ],
+  "note": "Kokoro kurulmadan once otomatik olarak SAPI'ye duser ve raporda fallback_used=true yazar.",
+  "kokoro": {
+    "model": "models/kokoro/kokoro-v1.0.int8.onnx",
+    "voices": "models/kokoro/voices-v1.0.bin",
+    "voice": "af_heart",
+    "speed": 1.0,
+    "lang": "en-us",
+    "python": ".venv-tts/Scripts/python.exe",
+    "note": "Izole ortam: proje kokunde .venv-tts. Ortam degiskenleri YTO_TTS_PYTHON, YTO_KOKORO_MODEL, YTO_KOKORO_VOICES yollari ezebilir.",
+    "sha256": {
+      "kokoro-v1.0.int8.onnx": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+      "voices-v1.0.bin": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+    }
+  },
+  "sapi": {
+    "rate": 0
+  },
+  "whisper": {
+    "enabled": true,
+    "model": "models/whisper/ggml-base.en.bin",
+    "min_recall": 0.7,
+    "note": "Varsayilan proje-goreli yol (tasinabilir). Model baska yerdeyse YTO_WHISPER_MODEL ortam degiskeni ile verilir; yeni model indirilmez."
+  },
+  "overlay": {
+    "enabled": true,
+    "fontfile": "C:/Windows/Fonts/arialbd.ttf",
+    "title_seconds": 2.5,
+    "wrap_chars": 20,
+    "max_label_chars": 40,
+    "title_font_size": 54,
+    "label_font_size": 44,
+    "y_ratio": 0.11
+  },
+  "post_process": {
+    "enabled": false,
+    "target_lufs": -14.0,
+    "true_peak": -1.5,
+    "lra": 11.0,
+    "chain": "highpass=f=70,acompressor=threshold=-20dB:ratio=2:attack=5:release=80:makeup=1",
+    "note": "Hafif ses duzenleme + EBU R128 normalizasyonu. Varsayilan KAPALI; voice-compare dinleme sonucu `voice-select --master` ile acilir. Sure degismez, hizlandirma yok."
+  },
+  "_ornek_notu": "Guvenli ornek yapilandirma: kimlik/onay alanlari maskelenmis, API toplama ve yukleme kapali. Gercek kullanimda config/voice.json olarak kopyalanip yerel onaylarla doldurulur."
 }

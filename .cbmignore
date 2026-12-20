@@ -1,0 +1,46 @@
+# Codebase Memory MCP: yalnizca kaynak kod indekslenir.
+secrets/
+.env
+.env.*
+**/*token*.json
+**/*client_secret*.json
+**/*oauth*.json
+_backups/
+data/
+outputs/
+.venv/
+**/__pycache__/
+*.csv
+*.mp4
+*.wav
+*.png
+*.gguf
+*.safetensors
+
+*.pem
+*.key
+*.pfx
+*.p12
+*.ckpt
+*.pt
+*.pth
+venv/
+.git/
+
+# --- ek dislamalar (Claude, 2026-12-15) ---
+*.zip
+*.sqlite
+logs/
+legacy_collection/*.csv
+
+# --- ek dislamalar (Claude, 2026-12-15, ikinci tur) ---
+.venv-tts/
+models/
+*.onnx
+*.bin
+*.dpapi
+*.joblib
+*.tar.gz
+*.sha256
+*.log
+*.jsonl

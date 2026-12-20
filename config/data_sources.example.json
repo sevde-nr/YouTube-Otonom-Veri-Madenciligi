@@ -1,7 +1,171 @@
-﻿{
-    "schema_version":  null,
-    "note":  null,
-    "blocked":  null,
-    "sources":  null,
-    "policy":  null
+{
+  "schema_version": 1,
+  "note": "Veri kaynagi kaydi. blocked: suresi gecmis eski API verisi ve ondan turetilmis ciktilar (her amac icin engelli). sources: aktif kaynaklar; expires_at sonrasi engelli; 'derived' yalniz YouTube derived-metrics ek politikasi kabul edildiyse eklenir. data/prospective/ toplayicinin kendi saklama mantigiyla yonetilir.",
+  "blocked": [
+    {
+      "pattern": "data/raw/*",
+      "status": "expired_legacy_api_data",
+      "reason": "Ekim 2026 toplamasi, 30 gun siniri asildi."
+    },
+    {
+      "pattern": "data/batches/*",
+      "status": "expired_legacy_api_data",
+      "reason": "Ekim 2026 toplamasi, 30 gun siniri asildi."
+    },
+    {
+      "pattern": "data/processed/*",
+      "status": "expired_legacy_api_data",
+      "reason": "Ekim 2026 verisinden islenmis; 30 gun siniri asildi."
+    },
+    {
+      "pattern": "data/snapshots/*",
+      "status": "expired_legacy_api_data",
+      "reason": "2026-10-16 olcumu; 30 gun siniri asildi."
+    },
+    {
+      "pattern": "outputs/eda/*",
+      "status": "derived_from_expired",
+      "reason": "Suresi gecmis veriden turetilmis."
+    },
+    {
+      "pattern": "outputs/growth_eda/*",
+      "status": "derived_from_expired",
+      "reason": "Suresi gecmis veriden turetilmis."
+    },
+    {
+      "pattern": "outputs/growth_modeling/*",
+      "status": "derived_from_expired",
+      "reason": "Suresi gecmis veriden turetilmis."
+    },
+    {
+      "pattern": "outputs/modeling/*",
+      "status": "derived_from_expired",
+      "reason": "Suresi gecmis veriden turetilmis."
+    },
+    {
+      "pattern": "outputs/literature_ablation/*",
+      "status": "derived_from_expired",
+      "reason": "Suresi gecmis veriden turetilmis."
+    },
+    {
+      "pattern": "outputs/strategy/*",
+      "status": "derived_from_expired",
+      "reason": "Strateji raporu suresi gecmis veriden turetilmis."
+    },
+    {
+      "pattern": "outputs/figures/*",
+      "status": "derived_from_expired",
+      "reason": "Suresi gecmis veriden turetilmis."
+    },
+    {
+      "pattern": "outputs/growth_targets/*",
+      "status": "derived_from_expired",
+      "reason": "Eski gecmis dosyasindan turetilir."
+    }
+  ],
+  "sources": [
+    {
+      "path": "data/refreshed/youtube_dataset_refreshed_2026-12-15.csv",
+      "kind": "non_authorized_api_refresh_of_legacy_ids",
+      "rows": 5646,
+      "collected_at_min": "2026-12-15T18:41:10Z",
+      "collected_at_max": "2026-12-15T18:42:07Z",
+      "expires_at": "2027-01-14T18:41:10Z",
+      "sha256": "91af6ba25833f12a38afe24d25aa46d8042c98f4f711566fb033897246787b25",
+      "allowed_purposes": [
+        "raw_display",
+        "quality_check",
+        "refresh_ids"
+      ],
+      "derived_use_allowed": false
+    },
+    {
+      "path": "outputs/automation/research.json",
+      "kind": "non_authorized_api_live_research",
+      "expires_at": "2026-12-24T14:58:34Z",
+      "allowed_purposes": [
+        "raw_display"
+      ],
+      "derived_use_allowed": false
+    },
+    {
+      "path": "data/licensed/zenodo_14602718/videos_labeled.csv",
+      "kind": "third_party_licensed_dataset",
+      "license": "CC-BY-4.0",
+      "manifest": "data/licensed/zenodo_14602718/SOURCE.json",
+      "expires_at": "2027-06-30T00:00:00Z",
+      "expires_note": "Lisans suresiz; bu tarih yeniden inceleme tarihidir.",
+      "allowed_purposes": [
+        "quality_check"
+      ],
+      "derived_use_allowed": false,
+      "training_note": "Egitim/EDA (derived) kullanici onayi ve politika incelemesi olmadan acilmaz (2026-12-17)."
+    },
+    {
+      "path": "data/licensed/zenodo_14602718/SOURCE.json",
+      "kind": "provenance_manifest",
+      "expires_at": "2027-06-30T00:00:00Z",
+      "allowed_purposes": [
+        "quality_check",
+        "raw_display"
+      ],
+      "derived_use_allowed": false
+    },
+    {
+      "path": "data/licensed/hf_sushan98_cc15k/metadata.csv",
+      "kind": "third_party_licensed_dataset",
+      "license": "CC-BY-4.0",
+      "manifest": "data/licensed/hf_sushan98_cc15k/SOURCE.json",
+      "expires_at": "2027-06-30T00:00:00Z",
+      "expires_note": "Lisans suresiz; bu tarih yeniden inceleme tarihidir.",
+      "allowed_purposes": [
+        "quality_check"
+      ],
+      "derived_use_allowed": false,
+      "training_note": "Egitim/EDA (derived) kullanici onayi ve politika incelemesi olmadan acilmaz (2026-12-17)."
+    },
+    {
+      "path": "data/licensed/hf_sushan98_cc15k/SOURCE.json",
+      "kind": "provenance_manifest",
+      "expires_at": "2027-06-30T00:00:00Z",
+      "allowed_purposes": [
+        "quality_check",
+        "raw_display"
+      ],
+      "derived_use_allowed": false
+    },
+    {
+      "path": "data/prospective/collector.sqlite",
+      "kind": "own_collector_youtube_api",
+      "allowed_purposes": [
+        "academic_experiment"
+      ],
+      "derived_use_allowed": false,
+      "expires_at": "2027-01-14T22:13:12Z",
+      "note": "Yalniz akademik deney (policy.academic_course_experiment). expires_at = ilk kesif + 30 gun (en erken saklama siniri)."
+    }
+  ],
+  "policy": {
+    "derived_metrics_allowed": false,
+    "note": "YouTube derived-metrics ek politikasi resmi olarak kabul edilmeden true yapilmaz.",
+    "academic_course_experiment": {
+      "enabled": true,
+      "approved_by": "<onaylayan kisi>",
+      "approved_at": "<onay tarihi>",
+      "scope": "Yerel akademik ders deneyi (veri madenciligi dersi raporu). Resmi YouTube izni DEGILDIR; politika riski kabul edildi.",
+      "conditions": [
+        "Hedef yalniz ham h24 izlenme (siniflandirma: sabit mutlak esik >= 1000; regresyon: log1p ve ham h24).",
+        "Buyume orani, begeni orani, katman ici viral etiket yok.",
+        "Yalniz yayin oncesi bilinen ozellikler.",
+        "Veri ve ciktilar paylasilmaz, harici yuklenmez; yalniz yerel ders raporu.",
+        "Ciktilar toplayici 30 gun saklama suresiyle birlikte silinir.",
+        "Ogrenen karar yalniz golge modda; aktif kullanim ayri onay ister.",
+        "derived_metrics_allowed=false degismez."
+      ],
+      "sources": [
+        "data/prospective/collector.sqlite"
+      ]
+    }
+  },
+  "_ornek_notu": "Guvenli ornek yapilandirma: kimlik/onay alanlari maskelenmis, API toplama ve yukleme kapali. Gercek kullanimda config/data_sources.json olarak kopyalanip yerel onaylarla doldurulur."
 }

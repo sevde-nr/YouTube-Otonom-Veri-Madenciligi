@@ -1,12 +1,120 @@
-﻿{
-    "schema_version":  null,
-    "note":  null,
-    "oauth":  null,
-    "private_integration_test":  null,
-    "autonomous_private_upload":  null,
-    "public_publish":  null,
-    "metadata":  null,
-    "upload":  null,
-    "schedule":  null,
-    "upload_queue":  null
+{
+  "schema_version": 1,
+  "note": "Yukleme yetkileri. Her ayar acik kullanici yetkisi ister; kod bunlari kendiliginden acmaz.",
+  "oauth": {
+    "upload_scopes": [
+      "https://www.googleapis.com/auth/youtube.upload",
+      "https://www.googleapis.com/auth/youtube.readonly"
+    ],
+    "public_scopes_separate_token": [
+      "https://www.googleapis.com/auth/youtube.force-ssl",
+      "https://www.googleapis.com/auth/youtube.readonly"
+    ],
+    "api_key_used_for_upload": false
+  },
+  "private_integration_test": {
+    "enabled": false,
+    "max_uploads": 1,
+    "privacy": "private",
+    "requires_fact_check_verified": false,
+    "authorized_by": "<onaylayan kisi>",
+    "authorized_at": "<onay tarihi>",
+    "scope": "Mevcut Ay evreleri videosunun (shorts_draft.mp4) BIR KEZ private yuklenmesi. Public yok, otomatik tekrar yok."
+  },
+  "autonomous_private_upload": {
+    "enabled": false,
+    "authorized_by": "<onaylayan kisi>",
+    "scope": "Yalniz dogrulanmis kanala PRIVATE yukleme. Public/unlisted yetki YOK. Deney videolari yuklenmez.",
+    "window_start": "2026-12-16T00:00:00+03:00",
+    "window_end": "2026-12-20T23:59:00+03:00",
+    "timezone": "+03:00",
+    "expected_channel_id": "<YOUTUBE_KANAL_ID>",
+    "privacy": "private",
+    "daily_limits": {
+      "default": 0,
+      "by_date_tsi": {
+        "2026-12-16": 2,
+        "2026-12-17": 4,
+        "2026-12-18": 3,
+        "2026-12-19": 5,
+        "2026-12-20": 3
+      },
+      "hard_max_per_day": 3,
+      "hard_max_by_date_tsi": {
+        "2026-12-17": 4,
+        "2026-12-19": 5
+      },
+      "note_2026_12_17": "Kullanici onayi 17 Ara 16:52 UTC: yalniz 17 Ara icin 1 ek (ogrenen motor deneysel) private video; diger gunler 3.",
+      "note_2026_12_19": "19 Aralik icin iki ek deneysel private video. Diger gunlerin sinirlari degismedi."
+    },
+    "max_attempts_per_video": 2,
+    "requires_fact_check_verified": false,
+    "fact_check_note": "Otomatik PRIVATE yuklemede kaynak dogrulamasi NOT_VERIFIED olarak kaydedilir ve public_allowed=false olur; public yayin kapisi (VERIFIED + ayri yetki) degismez.",
+    "excluded_topics": [
+      "Space",
+      "Technology"
+    ],
+    "excluded_title_keywords": [
+      "gps",
+      "magma",
+      "lava",
+      "moon phase",
+      "phases of the moon"
+    ],
+    "note": "Geri alma: `python auto_shorts.py autonomy-revoke` (kalici) veya acil durdurma `python auto_shorts.py autonomy-stop`."
+  },
+  "public_publish": {
+    "enabled": false,
+    "requires_fact_check_verified": true,
+    "allow_integration_test_uploads": false
+  },
+  "metadata": {
+    "category_by_topic": {
+      "Space": "28",
+      "Science": "28",
+      "Technology": "28",
+      "Artificial Intelligence": "28",
+      "Geography": "27",
+      "General Knowledge": "27"
+    },
+    "default_category_id": "27",
+    "default_language": "en",
+    "contains_synthetic_media": true,
+    "made_for_kids": false,
+    "max_tags_chars": 450
+  },
+  "upload": {
+    "chunk_mb": 8,
+    "max_chunk_errors": 5,
+    "max_backoff_seconds": 60,
+    "duplicate_title_check_recent": 25,
+    "duration_tolerance_seconds": 0.15
+  },
+  "schedule": {
+    "enabled": true,
+    "hours_tsi": [
+      "10:00",
+      "14:00",
+      "18:00"
+    ],
+    "videos_per_slot": 1,
+    "slot_grace_minutes": 45,
+    "note": "Zamanlanmis gorev 20 dakikada bir ve oturum acilisinda uyanir. Bugunun saati gelmis ve calismamis slotlari ayni gun telafi edilir (en fazla upload_queue.max_catchup_per_run); onceki gunler biriktirilmez. Kuyrukta bekleyen video yeni uretim ihtiyacindan dusulur. slot_grace_minutes yalniz eski due_slot yardimcisi icindir."
+  },
+  "upload_queue": {
+    "offline_retry_minutes": 20,
+    "api_backoff_minutes": [
+      20,
+      40,
+      80,
+      160,
+      240
+    ],
+    "max_api_error_attempts": 6,
+    "max_catchup_per_run": 3,
+    "connectivity_host": "youtube.googleapis.com",
+    "connectivity_timeout_seconds": 5,
+    "note": "Uretim internetsiz calisir; QA gecen video outputs/jobs/<is>/ altinda kalici kuyrukta bekler (SHA256, QA raporu, is no). Internet yoksa baglanti 20 dk arayla, Windows oturum acilisinda ve slot saatinde hemen kontrol edilir (TCP 443; API cagrisi yok, ComfyUI/GPU yok). Kuyruk bossa YouTube API sorgusu yapilmaz. Ag hatasi deneme hakkini harcamaz; API hatasinda artan bekleme, max_api_error_attempts sonra upload_blocked (video silinmez). Yetki bitince kuyruk saklanir."
+  },
+  "_ornek_notu": "Guvenli ornek yapilandirma: kimlik/onay alanlari maskelenmis, API toplama ve yukleme kapali. Gercek kullanimda config/upload_policy.json olarak kopyalanip yerel onaylarla doldurulur."
 }

@@ -1,0 +1,6 @@
+# Seslendirme icin ayri sanal ortam (.venv-tts). scripts/install_kokoro.ps1 ayni surumleri kurar.
+kokoro-onnx==0.6.1
+onnxruntime==1.32.0
+espeakng-loader==0.2.4
+soundfile
+numpy

@@ -1,0 +1,145 @@
+{
+  "8": {
+    "inputs": {
+      "samples": [
+        "31",
+        0
+      ],
+      "vae": [
+        "39",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Kod Çözme",
+      "cnr_id": "comfy-core",
+      "ver": "0.3.40"
+    }
+  },
+  "9": {
+    "inputs": {
+      "filename_prefix": "ComfyUI",
+      "images": [
+        "8",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Görüntüyü Kaydet",
+      "cnr_id": "comfy-core",
+      "ver": "0.3.40"
+    }
+  },
+  "27": {
+    "inputs": {
+      "width": 512,
+      "height": 512,
+      "batch_size": 1
+    },
+    "class_type": "EmptySD3LatentImage",
+    "_meta": {
+      "title": "BoşSD3GizliGörüntü",
+      "cnr_id": "comfy-core",
+      "ver": "0.3.40"
+    }
+  },
+  "31": {
+    "inputs": {
+      "seed": 977200108343615,
+      "steps": 4,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1,
+      "model": [
+        "46",
+        0
+      ],
+      "positive": [
+        "41",
+        0
+      ],
+      "negative": [
+        "42",
+        0
+      ],
+      "latent_image": [
+        "27",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "KSampler",
+      "cnr_id": "comfy-core",
+      "ver": "0.3.40"
+    }
+  },
+  "39": {
+    "inputs": {
+      "vae_name": "ae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "VAE Yükle",
+      "cnr_id": "comfy-core",
+      "ver": "0.3.40"
+    }
+  },
+  "40": {
+    "inputs": {
+      "clip_name1": "clip_l.safetensors",
+      "clip_name2": "t5xxl_fp8_e4m3fn_scaled.safetensors",
+      "type": "flux",
+      "device": "default"
+    },
+    "class_type": "DualCLIPLoader",
+    "_meta": {
+      "title": "İkili CLIP Yükleyici",
+      "cnr_id": "comfy-core",
+      "ver": "0.3.40"
+    }
+  },
+  "41": {
+    "inputs": {
+      "clip_l": "A smartphone displaying a navigation map in the foreground, with planet Earth and multiple GPS satellites visible in the background, believable scale and spatial arrangement. Photorealistic cinematic 3D technology explainer, realistic smartphone materials, detailed satellites, realistic Earth atmosphere, dramatic but natural lighting, strong visual depth, vivid natural colors. Clean centered composition, no typography, no captions, no watermark, no logos.",
+      "t5xxl": "A smartphone displaying a navigation map in the foreground, with planet Earth and multiple GPS satellites visible in the background, believable scale and spatial arrangement. Photorealistic cinematic 3D technology explainer, realistic smartphone materials, detailed satellites, realistic Earth atmosphere, dramatic but natural lighting, strong visual depth, vivid natural colors. Clean centered composition, no typography, no captions, no watermark, no logos.",
+      "guidance": 3.5,
+      "clip": [
+        "40",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncodeFlux",
+    "_meta": {
+      "title": "CLIPMetinKodlamaFlux",
+      "cnr_id": "comfy-core",
+      "ver": "0.3.40"
+    }
+  },
+  "42": {
+    "inputs": {
+      "conditioning": [
+        "41",
+        0
+      ]
+    },
+    "class_type": "ConditioningZeroOut",
+    "_meta": {
+      "title": "KoşullandırmaSıfırla",
+      "cnr_id": "comfy-core",
+      "ver": "0.3.40"
+    }
+  },
+  "46": {
+    "inputs": {
+      "unet_name": "flux1-schnell-Q3_K_S.gguf"
+    },
+    "class_type": "UnetLoaderGGUF",
+    "_meta": {
+      "title": "Unet Loader (GGUF)"
+    }
+  }
+}

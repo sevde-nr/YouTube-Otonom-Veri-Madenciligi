@@ -1,0 +1,1127 @@
+{
+ "schema_version": 1,
+ "note": "Kuratorlu kisa senaryo kutuphanesi (LLM yok). Iddialar NOT_VERIFIED; public icin insan kaynak dogrulamasi gerekir. Kaynak adaylari otomatik kontrol edilmedi.",
+ "scripts": {
+  "Rainbows": {
+   "title": "How does a rainbow form?",
+   "category_id": "28",
+   "hashtags": [
+    "#Shorts",
+    "#Science",
+    "#Rainbow"
+   ],
+   "claims": [
+    "Sunlight is made of many wavelengths (colors).",
+    "Raindrops refract, reflect inside, and refract sunlight again, separating colors.",
+    "The primary rainbow appears at about 42 degrees from the point opposite the Sun."
+   ],
+   "facts": [
+    "Sunlight is made of many wavelengths (colors).",
+    "Raindrops refract, reflect inside, and refract sunlight again, separating colors.",
+    "The primary rainbow appears at about 42 degrees from the point opposite the Sun."
+   ],
+   "source_candidates": [
+    "https://www.metoffice.gov.uk/weather/learn-about/weather/optical-effects/rainbows"
+   ],
+   "hook": "A rainbow needs sunlight and rain at the same time.",
+   "closing": "Every rainbow is personal: it depends on where you stand.",
+   "beats": [
+    {
+     "text": "A rainbow needs two things: sunlight behind you and rain in front of you.",
+     "priority": 1,
+     "visual": {
+      "shot": "wide",
+      "subject": "a vivid double rainbow arching over green hills after rain",
+      "setting": "countryside with dark storm clouds",
+      "lighting": "low afternoon sun from behind the camera",
+      "motion": "the camera pushes slowly toward the rainbow"
+     }
+    },
+    {
+     "text": "Sunlight looks white, but it is a mix of many colors.",
+     "priority": 1,
+     "visual": {
+      "shot": "close",
+      "subject": "a beam of white sunlight entering a clear glass prism and fanning into colors",
+      "setting": "dark studio table",
+      "lighting": "single hard light beam",
+      "motion": "the spectrum slowly sweeps across the table"
+     }
+    },
+    {
+     "text": "When light enters a raindrop, it bends, reflects off the back, and bends again.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "a single round water droplet hanging from a leaf with sunlight glowing inside it",
+      "setting": "blurred green garden",
+      "lighting": "bright backlight with sparkling highlights",
+      "motion": "the droplet trembles gently"
+     }
+    },
+    {
+     "text": "Each color bends by a slightly different amount, so the colors spread apart.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "light splitting into red, green and violet rays inside a falling raindrop",
+      "setting": "dark background with fine mist",
+      "lighting": "glowing colored rays",
+      "motion": "rays separate slowly as the drop falls"
+     }
+    },
+    {
+     "text": "Millions of drops at the same angle, about forty two degrees, build the bow.",
+     "priority": 2,
+     "visual": {
+      "shot": "wide",
+      "subject": "a bright rainbow over a waterfall with fine spray",
+      "setting": "rocky gorge",
+      "lighting": "strong sunlight through mist",
+      "motion": "mist drifts and the rainbow shimmers"
+     }
+    },
+    {
+     "text": "Move, and your rainbow moves with you.",
+     "priority": 3,
+     "visual": {
+      "shot": "medium",
+      "subject": "a person walking on a wet road toward a rainbow in the distance",
+      "setting": "rural road after rain",
+      "lighting": "golden backlight",
+      "motion": "the person walks slowly forward"
+     }
+    }
+   ]
+  },
+  "Lightning": {
+   "title": "Why does thunder come after lightning?",
+   "category_id": "28",
+   "hashtags": [
+    "#Shorts",
+    "#Science",
+    "#Lightning",
+    "#Weather"
+   ],
+   "claims": [
+    "Lightning is a giant electrical discharge in storm clouds.",
+    "The channel heats air extremely quickly, and the expansion makes thunder.",
+    "Light travels far faster than sound, which covers roughly one kilometre in three seconds."
+   ],
+   "facts": [
+    "Lightning is a giant electrical discharge in storm clouds.",
+    "The channel heats air extremely quickly, and the expansion makes thunder.",
+    "Light travels far faster than sound, which covers roughly one kilometre in three seconds."
+   ],
+   "source_candidates": [
+    "https://www.weather.gov/safety/lightning-science-thunder"
+   ],
+   "hook": "Lightning and thunder happen at the same moment.",
+   "closing": "Count the seconds and you can estimate how far the storm is.",
+   "beats": [
+    {
+     "text": "Lightning and thunder happen together. So why do we hear thunder later?",
+     "priority": 1,
+     "visual": {
+      "shot": "wide",
+      "subject": "a huge lightning bolt striking over a dark plain at night",
+      "setting": "open prairie under storm clouds",
+      "lighting": "bright electric flash lighting the clouds",
+      "motion": "the bolt flickers and the clouds glow"
+     }
+    },
+    {
+     "text": "Inside storm clouds, ice and water collide and separate electric charge.",
+     "priority": 1,
+     "visual": {
+      "shot": "close",
+      "subject": "towering dark storm clouds with internal flashes of light",
+      "setting": "evening sky",
+      "lighting": "dim blue light with internal glows",
+      "motion": "clouds churn slowly"
+     }
+    },
+    {
+     "text": "A lightning bolt heats the air hotter than the surface of the Sun.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "a bright white branching lightning channel glowing intensely",
+      "setting": "black night sky",
+      "lighting": "blinding white-blue glow",
+      "motion": "the channel pulses with light"
+     }
+    },
+    {
+     "text": "That air expands violently, and the shock becomes the sound of thunder.",
+     "priority": 1,
+     "visual": {
+      "shot": "medium",
+      "subject": "rain-soaked trees shaking in a stormy wind beneath a flashing sky",
+      "setting": "forest edge at night",
+      "lighting": "brief flashes of light",
+      "motion": "branches sway as rain falls"
+     }
+    },
+    {
+     "text": "Light reaches you almost instantly, but sound needs about three seconds per kilometre.",
+     "priority": 1,
+     "visual": {
+      "shot": "wide",
+      "subject": "a distant thunderstorm over a city skyline seen from far away",
+      "setting": "city at dusk",
+      "lighting": "purple storm light",
+      "motion": "lightning flickers far away while the camera holds steady"
+     }
+    },
+    {
+     "text": "Count the seconds, and you know how far away the storm is.",
+     "priority": 2,
+     "visual": {
+      "shot": "close",
+      "subject": "a person watching a distant storm from a window with rain drops on the glass",
+      "setting": "cozy dark room",
+      "lighting": "cool flashes from outside",
+      "motion": "raindrops run slowly down the glass"
+     }
+    }
+   ]
+  },
+  "Ocean Salt": {
+   "title": "Why is the ocean salty?",
+   "category_id": "28",
+   "hashtags": [
+    "#Shorts",
+    "#Science",
+    "#Ocean"
+   ],
+   "claims": [
+    "Rain is slightly acidic and slowly dissolves minerals from rocks.",
+    "Rivers carry dissolved ions such as sodium and chloride to the sea.",
+    "Evaporation removes water but leaves salts behind, so they accumulate over long timescales; hydrothermal vents also add minerals."
+   ],
+   "facts": [
+    "Rain is slightly acidic and slowly dissolves minerals from rocks.",
+    "Rivers carry dissolved ions such as sodium and chloride to the sea.",
+    "Evaporation removes water but leaves salts behind, so they accumulate over long timescales; hydrothermal vents also add minerals."
+   ],
+   "source_candidates": [
+    "https://oceanservice.noaa.gov/facts/whysalty.html"
+   ],
+   "hook": "Rivers are fresh. So why is the sea salty?",
+   "closing": "The sea keeps the salt the sky leaves behind.",
+   "beats": [
+    {
+     "text": "Rivers taste fresh, so why is the ocean salty?",
+     "priority": 1,
+     "visual": {
+      "shot": "wide",
+      "subject": "waves crashing on a rocky coast with white foam",
+      "setting": "wild coastline",
+      "lighting": "overcast soft daylight",
+      "motion": "waves roll in slowly"
+     }
+    },
+    {
+     "text": "Rain is slightly acidic, and over time it dissolves tiny amounts of minerals from rocks.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "raindrops hitting a rough grey stone surface and running down its cracks",
+      "setting": "mountain rock face",
+      "lighting": "cool diffuse light",
+      "motion": "water trickles slowly over the rock"
+     }
+    },
+    {
+     "text": "Rivers carry those dissolved salts all the way to the sea.",
+     "priority": 1,
+     "visual": {
+      "shot": "wide",
+      "subject": "a winding river flowing through a valley into the ocean",
+      "setting": "coastal valley from above",
+      "lighting": "golden hour light",
+      "motion": "the camera drifts along the river toward the sea"
+     }
+    },
+    {
+     "text": "The sun evaporates seawater, but the salt stays behind.",
+     "priority": 1,
+     "visual": {
+      "shot": "close",
+      "subject": "sunlight glittering on a calm sea surface with faint mist rising",
+      "setting": "open ocean",
+      "lighting": "bright sun near the horizon",
+      "motion": "mist rises gently from the water"
+     }
+    },
+    {
+     "text": "Over millions of years, that salt has built up.",
+     "priority": 2,
+     "visual": {
+      "shot": "medium",
+      "subject": "white salt crystals forming along the edge of a shallow tidal pool",
+      "setting": "salt flat coastline",
+      "lighting": "warm afternoon light",
+      "motion": "water slowly recedes leaving sparkling crystals"
+     }
+    },
+    {
+     "text": "Vents on the sea floor add minerals too.",
+     "priority": 3,
+     "visual": {
+      "shot": "close",
+      "subject": "a deep sea hydrothermal vent releasing dark mineral-rich plumes",
+      "setting": "dark ocean floor",
+      "lighting": "faint blue light",
+      "motion": "plumes billow upward"
+     }
+    }
+   ]
+  },
+  "Autumn Leaves": {
+   "title": "Why do leaves change color in autumn?",
+   "category_id": "28",
+   "hashtags": [
+    "#Shorts",
+    "#Science",
+    "#Nature",
+    "#Autumn"
+   ],
+   "claims": [
+    "Chlorophyll makes leaves green and breaks down as days shorten in autumn.",
+    "Yellow and orange carotenoids are present all year but hidden by chlorophyll.",
+    "Red anthocyanins are newly produced in some species in autumn."
+   ],
+   "facts": [
+    "Chlorophyll makes leaves green and breaks down as days shorten in autumn.",
+    "Yellow and orange carotenoids are present all year but hidden by chlorophyll.",
+    "Red anthocyanins are newly produced in some species in autumn."
+   ],
+   "source_candidates": [
+    "https://www.usda.gov/media/blog/2019/10/23/why-do-leaves-change-color-fall"
+   ],
+   "hook": "Those autumn colors were hiding in the leaf all summer.",
+   "closing": "Autumn does not paint the leaves; it reveals them.",
+   "beats": [
+    {
+     "text": "Many autumn colors were inside the leaf all summer.",
+     "priority": 1,
+     "visual": {
+      "shot": "wide",
+      "subject": "a forest of bright orange, red and yellow trees",
+      "setting": "hillside forest in autumn",
+      "lighting": "soft golden morning light",
+      "motion": "the camera glides slowly over the treetops"
+     }
+    },
+    {
+     "text": "Leaves are green because of chlorophyll, the pigment that captures sunlight.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "a vivid green leaf with glowing veins lit from behind",
+      "setting": "blurred summer garden",
+      "lighting": "bright backlight",
+      "motion": "the leaf sways gently"
+     }
+    },
+    {
+     "text": "As days get shorter and colder, trees stop making it, and the green fades.",
+     "priority": 1,
+     "visual": {
+      "shot": "close",
+      "subject": "a single leaf turning from green to yellow on a branch",
+      "setting": "cool autumn garden",
+      "lighting": "low warm sunlight",
+      "motion": "a light breeze moves the leaf"
+     }
+    },
+    {
+     "text": "That reveals yellow and orange pigments that were hidden underneath.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "the texture of a golden yellow leaf with fine veins",
+      "setting": "dark background",
+      "lighting": "warm side light",
+      "motion": "the camera moves slowly across the leaf surface"
+     }
+    },
+    {
+     "text": "Some trees, like maples, also make new red pigments in autumn.",
+     "priority": 2,
+     "visual": {
+      "shot": "medium",
+      "subject": "a red maple tree beside a calm lake",
+      "setting": "lakeside in autumn",
+      "lighting": "soft overcast light",
+      "motion": "red leaves drift down onto the water"
+     }
+    },
+    {
+     "text": "Then the leaves fall, and the tree rests for winter.",
+     "priority": 3,
+     "visual": {
+      "shot": "wide",
+      "subject": "colorful leaves falling onto a forest path",
+      "setting": "quiet woodland path",
+      "lighting": "hazy afternoon light",
+      "motion": "leaves drift slowly to the ground"
+     }
+    }
+   ]
+  },
+  "Floating Ice": {
+   "title": "Why does ice float on water?",
+   "category_id": "28",
+   "hashtags": [
+    "#Shorts",
+    "#Science",
+    "#Physics",
+    "#Water"
+   ],
+   "claims": [
+    "Most substances are denser as solids than as liquids, but water is an exception.",
+    "Hydrogen bonds hold water molecules in an open hexagonal lattice in ice.",
+    "Ice is about nine percent less dense than liquid water, so it floats; lake ice insulates the water below."
+   ],
+   "facts": [
+    "Most substances are denser as solids than as liquids, but water is an exception.",
+    "Hydrogen bonds hold water molecules in an open hexagonal lattice in ice.",
+    "Ice is about nine percent less dense than liquid water, so it floats; lake ice insulates the water below."
+   ],
+   "source_candidates": [
+    "https://www.usgs.gov/special-topics/water-science-school/science/ice-and-water"
+   ],
+   "hook": "Most solids sink in their own liquid. Ice does not.",
+   "closing": "A strange property of water helps keep lakes alive in winter.",
+   "beats": [
+    {
+     "text": "Most solids sink in their own liquid, but ice floats.",
+     "priority": 1,
+     "visual": {
+      "shot": "close",
+      "subject": "clear ice cubes floating in a glass of water",
+      "setting": "dark kitchen counter",
+      "lighting": "crisp side light with sparkling reflections",
+      "motion": "the ice cubes bob gently"
+     }
+    },
+    {
+     "text": "Water molecules are held together by hydrogen bonds.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "a cluster of tiny glistening water droplets merging on a surface",
+      "setting": "dark background",
+      "lighting": "cool blue light",
+      "motion": "droplets slowly merge together"
+     }
+    },
+    {
+     "text": "When water freezes, these bonds lock the molecules into an open six-sided pattern.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "a detailed six-sided snowflake crystal",
+      "setting": "black velvet background",
+      "lighting": "soft cold light",
+      "motion": "the snowflake rotates slowly"
+     }
+    },
+    {
+     "text": "That open pattern takes up more space, so ice is about nine percent less dense.",
+     "priority": 1,
+     "visual": {
+      "shot": "medium",
+      "subject": "a large iceberg floating in calm dark water with most of its mass below the surface",
+      "setting": "polar sea",
+      "lighting": "cold overcast light",
+      "motion": "the iceberg drifts slowly"
+     }
+    },
+    {
+     "text": "Floating ice covers lakes and insulates the water below.",
+     "priority": 2,
+     "visual": {
+      "shot": "wide",
+      "subject": "a frozen lake surrounded by snowy pine trees",
+      "setting": "winter forest",
+      "lighting": "pale winter sun",
+      "motion": "light snow drifts across the ice"
+     }
+    },
+    {
+     "text": "Fish keep swimming under the frozen surface.",
+     "priority": 3,
+     "visual": {
+      "shot": "medium",
+      "subject": "fish swimming beneath a layer of clear ice",
+      "setting": "underwater lake view",
+      "lighting": "soft light filtering through ice",
+      "motion": "fish glide slowly"
+     }
+    }
+   ]
+  },
+  "Honey": {
+   "title": "How do bees make honey?",
+   "category_id": "28",
+   "hashtags": [
+    "#Shorts",
+    "#Science",
+    "#Bees",
+    "#Nature"
+   ],
+   "claims": [
+    "Honey bees collect nectar from flowers.",
+    "Enzymes added by bees convert sucrose into simpler sugars.",
+    "Bees evaporate water by fanning their wings until honey is thick, then seal cells with wax."
+   ],
+   "facts": [
+    "Honey bees collect nectar from flowers.",
+    "Enzymes added by bees convert sucrose into simpler sugars.",
+    "Bees evaporate water by fanning their wings until honey is thick, then seal cells with wax."
+   ],
+   "source_candidates": [
+    "https://www.usda.gov/peoplesgarden/pollinators/honey-bees"
+   ],
+   "hook": "Honey starts as watery flower nectar.",
+   "closing": "A spoonful of honey is the work of many bees and many flowers.",
+   "beats": [
+    {
+     "text": "Honey starts as a watery sugar drink made by flowers, called nectar.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "a honey bee drinking nectar from a bright yellow flower",
+      "setting": "sunny meadow",
+      "lighting": "warm morning sunlight",
+      "motion": "the bee moves slowly over the flower"
+     }
+    },
+    {
+     "text": "Bees carry it back to the hive in a special honey stomach.",
+     "priority": 1,
+     "visual": {
+      "shot": "medium",
+      "subject": "honey bees flying toward the entrance of a wooden hive",
+      "setting": "garden with flowers",
+      "lighting": "golden afternoon light",
+      "motion": "bees fly in and out of the hive"
+     }
+    },
+    {
+     "text": "Enzymes from the bees break the sugars into simpler ones.",
+     "priority": 1,
+     "visual": {
+      "shot": "close",
+      "subject": "worker bees passing droplets of nectar to each other on a honeycomb",
+      "setting": "inside a beehive",
+      "lighting": "warm amber light",
+      "motion": "the bees move busily"
+     }
+    },
+    {
+     "text": "Then they fan their wings to evaporate water until the nectar becomes thick honey.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "bees fanning their wings over honeycomb cells filled with glistening honey",
+      "setting": "beehive interior",
+      "lighting": "warm golden glow",
+      "motion": "wings flutter rapidly"
+     }
+    },
+    {
+     "text": "Finally, they seal each cell with a cap of beeswax.",
+     "priority": 2,
+     "visual": {
+      "shot": "macro",
+      "subject": "capped honeycomb cells with pale wax tops",
+      "setting": "close inside the hive",
+      "lighting": "soft warm light",
+      "motion": "the camera slides slowly across the comb"
+     }
+    },
+    {
+     "text": "Stored this way, honey can keep for a very long time.",
+     "priority": 3,
+     "visual": {
+      "shot": "close",
+      "subject": "golden honey dripping slowly from a wooden dipper into a jar",
+      "setting": "rustic kitchen table",
+      "lighting": "warm window light",
+      "motion": "honey flows in a thick ribbon"
+     }
+    }
+   ]
+  },
+  "Twinkling Stars": {
+   "title": "Why do stars twinkle?",
+   "category_id": "28",
+   "hashtags": [
+    "#Shorts",
+    "#Science",
+    "#Astronomy",
+    "#Stars"
+   ],
+   "claims": [
+    "Starlight passes through turbulent layers of Earth’s atmosphere.",
+    "Air pockets with different temperatures bend light slightly differently, making stars flicker (scintillation).",
+    "Planets usually twinkle less because they appear as tiny disks rather than points; above the atmosphere stars do not twinkle."
+   ],
+   "facts": [
+    "Starlight passes through turbulent layers of Earth’s atmosphere.",
+    "Air pockets with different temperatures bend light slightly differently, making stars flicker (scintillation).",
+    "Planets usually twinkle less because they appear as tiny disks rather than points; above the atmosphere stars do not twinkle."
+   ],
+   "source_candidates": [
+    "https://spaceplace.nasa.gov/twinkling/en/"
+   ],
+   "hook": "Stars do not actually flicker. Our air does.",
+   "closing": "In space, stars shine steadily.",
+   "beats": [
+    {
+     "text": "Stars do not really flicker. The twinkle happens much closer to home.",
+     "priority": 1,
+     "visual": {
+      "shot": "wide",
+      "subject": "a dense starry night sky over a calm desert landscape",
+      "setting": "desert at night",
+      "lighting": "deep blue night with bright stars",
+      "motion": "stars shimmer as the camera tilts up"
+     }
+    },
+    {
+     "text": "Starlight travels for years, then crosses our moving atmosphere in the last instant.",
+     "priority": 1,
+     "visual": {
+      "shot": "wide",
+      "subject": "the band of the Milky Way above mountain peaks",
+      "setting": "high mountains at night",
+      "lighting": "cool starlight",
+      "motion": "the camera slowly pans across the sky"
+     }
+    },
+    {
+     "text": "Pockets of warm and cool air bend the light in slightly different directions.",
+     "priority": 1,
+     "visual": {
+      "shot": "close",
+      "subject": "heat shimmer rising above a hot road distorting the view behind it",
+      "setting": "desert highway",
+      "lighting": "hot midday light",
+      "motion": "the air ripples and shimmers"
+     }
+    },
+    {
+     "text": "So the star seems to jump and change brightness many times a second.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "a single bright star flickering with colors in a dark sky",
+      "setting": "black sky",
+      "lighting": "sharp point of light",
+      "motion": "the star flickers rapidly",
+      "fallback_procedural": {
+       "template": "star_scintillation",
+       "palette": "indigo",
+       "params": {
+        "y": 0.38
+       }
+      }
+     }
+    },
+    {
+     "text": "Planets look like tiny disks, so they usually twinkle less.",
+     "priority": 2,
+     "visual": {
+      "shot": "medium",
+      "subject": "a bright steady planet above a twilight horizon with faint twinkling stars",
+      "setting": "lake at dusk",
+      "lighting": "fading orange twilight",
+      "motion": "calm water reflects the planet"
+     }
+    },
+    {
+     "text": "Above the atmosphere, astronauts see steady starlight.",
+     "priority": 3,
+     "visual": {
+      "shot": "wide",
+      "subject": "a space station window looking out at steady bright stars",
+      "setting": "orbit high above Earth",
+      "lighting": "cold starlight",
+      "motion": "the station rotates slowly"
+     }
+    }
+   ]
+  },
+  "Clouds": {
+   "title": "How do clouds form?",
+   "category_id": "28",
+   "hashtags": [
+    "#Shorts",
+    "#Science",
+    "#Weather",
+    "#Clouds"
+   ],
+   "claims": [
+    "Air near the ground contains invisible water vapor.",
+    "Rising air expands and cools, and cooler air holds less vapor.",
+    "Vapor condenses onto tiny particles such as dust or salt, forming droplets that make a cloud."
+   ],
+   "facts": [
+    "Air near the ground contains invisible water vapor.",
+    "Rising air expands and cools, and cooler air holds less vapor.",
+    "Vapor condenses onto tiny particles such as dust or salt, forming droplets that make a cloud."
+   ],
+   "source_candidates": [
+    "https://scied.ucar.edu/learning-zone/clouds/how-clouds-form"
+   ],
+   "hook": "A cloud can weigh hundreds of tonnes. So how does it float?",
+   "closing": "A cloud is just invisible water made visible.",
+   "beats": [
+    {
+     "text": "Every cloud starts as invisible water vapor in the air.",
+     "priority": 1,
+     "visual": {
+      "shot": "wide",
+      "subject": "white cumulus clouds drifting over green fields",
+      "setting": "summer countryside",
+      "lighting": "bright midday sun",
+      "motion": "the clouds drift slowly across the sky"
+     }
+    },
+    {
+     "text": "When warm air rises, it expands and cools.",
+     "priority": 1,
+     "visual": {
+      "shot": "wide",
+      "subject": "warm air shimmering over a sunlit lake with mist lifting upward",
+      "setting": "lake in the early morning",
+      "lighting": "low sunrise light",
+      "motion": "mist rises gently"
+     }
+    },
+    {
+     "text": "Cool air cannot hold as much vapor, so the vapor condenses into tiny droplets.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "tiny water droplets condensing on a cold glass surface",
+      "setting": "dark background",
+      "lighting": "cool side light",
+      "motion": "droplets slowly grow"
+     }
+    },
+    {
+     "text": "Each droplet forms around a speck of dust, salt or smoke.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "floating dust particles glowing in a beam of light",
+      "setting": "dark room",
+      "lighting": "single sunbeam",
+      "motion": "particles drift slowly"
+     }
+    },
+    {
+     "text": "Billions of droplets together are what we see as a cloud.",
+     "priority": 2,
+     "visual": {
+      "shot": "wide",
+      "subject": "a towering cumulus cloud growing upward in a blue sky",
+      "setting": "open sky",
+      "lighting": "bright afternoon light",
+      "motion": "the cloud billows upward"
+     }
+    },
+    {
+     "text": "The droplets are so small that rising air keeps them up.",
+     "priority": 3,
+     "visual": {
+      "shot": "close",
+      "subject": "soft edges of a white cloud with sunlight shining through",
+      "setting": "high sky",
+      "lighting": "backlit golden light",
+      "motion": "the edges swirl slowly"
+     }
+    }
+   ]
+  },
+  "Earthquakes": {
+   "title": "Why do earthquakes happen?",
+   "category_id": "28",
+   "hashtags": [
+    "#Shorts",
+    "#Science",
+    "#Earth",
+    "#Geology"
+   ],
+   "claims": [
+    "Earth’s outer shell is divided into tectonic plates that move slowly.",
+    "Friction locks faults while stress builds up in the rocks.",
+    "When the stress exceeds friction, rocks slip suddenly and release energy as seismic waves."
+   ],
+   "facts": [
+    "Earth’s outer shell is divided into tectonic plates that move slowly.",
+    "Friction locks faults while stress builds up in the rocks.",
+    "When the stress exceeds friction, rocks slip suddenly and release energy as seismic waves."
+   ],
+   "source_candidates": [
+    "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+   ],
+   "hook": "The ground under your feet is moving right now.",
+   "closing": "Earthquakes are the planet releasing stress built up over years.",
+   "beats": [
+    {
+     "text": "The ground under your feet is slowly moving right now.",
+     "priority": 1,
+     "visual": {
+      "shot": "wide",
+      "subject": "a long fault line cutting across a dry valley",
+      "setting": "desert valley from above",
+      "lighting": "low golden light",
+      "motion": "the camera glides along the fault"
+     }
+    },
+    {
+     "text": "Earth’s outer shell is broken into huge plates that creep a few centimetres a year.",
+     "priority": 1,
+     "visual": {
+      "shot": "wide",
+      "subject": "a rugged mountain range formed by colliding plates",
+      "setting": "mountains under clear sky",
+      "lighting": "crisp afternoon light",
+      "motion": "clouds pass over the peaks"
+     }
+    },
+    {
+     "text": "Where plates meet, friction locks the rocks together.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "two layers of rock pressed tightly together with a jagged crack between them",
+      "setting": "rock outcrop",
+      "lighting": "harsh side light",
+      "motion": "dust trickles from the crack"
+     }
+    },
+    {
+     "text": "Stress builds for years until the rocks suddenly slip.",
+     "priority": 1,
+     "visual": {
+      "shot": "close",
+      "subject": "a crack splitting across a dry rock surface",
+      "setting": "barren landscape",
+      "lighting": "dramatic low light",
+      "motion": "the crack slowly widens"
+     }
+    },
+    {
+     "text": "That sudden slip sends seismic waves through the ground, and we feel shaking.",
+     "priority": 1,
+     "visual": {
+      "shot": "medium",
+      "subject": "a seismograph needle drawing sharp zigzag lines on paper",
+      "setting": "laboratory desk",
+      "lighting": "soft lamp light",
+      "motion": "the needle vibrates rapidly"
+     }
+    },
+    {
+     "text": "Scientists measure those waves to locate every quake.",
+     "priority": 3,
+     "visual": {
+      "shot": "medium",
+      "subject": "a geologist checking instruments at a monitoring station",
+      "setting": "field station in hills",
+      "lighting": "morning light",
+      "motion": "the geologist adjusts a sensor"
+     }
+    }
+   ]
+  },
+  "Photosynthesis": {
+   "title": "How do plants make oxygen?",
+   "category_id": "28",
+   "hashtags": [
+    "#Shorts",
+    "#Science",
+    "#Plants",
+    "#Biology"
+   ],
+   "claims": [
+    "Plants use light energy in photosynthesis.",
+    "Carbon dioxide and water are converted into sugar.",
+    "Oxygen released in photosynthesis comes from splitting water molecules."
+   ],
+   "facts": [
+    "Plants use light energy in photosynthesis.",
+    "Carbon dioxide and water are converted into sugar.",
+    "Oxygen released in photosynthesis comes from splitting water molecules."
+   ],
+   "source_candidates": [
+    "https://education.nationalgeographic.org/resource/photosynthesis/"
+   ],
+   "hook": "The oxygen plants release comes from water, not from carbon dioxide.",
+   "closing": "Every breath connects you to sunlight captured by a leaf.",
+   "beats": [
+    {
+     "text": "Much of the oxygen you breathe was split out of water by plants and algae.",
+     "priority": 1,
+     "visual": {
+      "shot": "wide",
+      "subject": "sunlight streaming through a lush green forest canopy",
+      "setting": "rainforest",
+      "lighting": "bright shafts of sunlight",
+      "motion": "the camera rises slowly toward the canopy"
+     }
+    },
+    {
+     "text": "Leaves capture sunlight with a green pigment called chlorophyll.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "the surface of a green leaf glowing in sunlight",
+      "setting": "garden",
+      "lighting": "strong backlight showing veins",
+      "motion": "the leaf moves gently in the breeze"
+     }
+    },
+    {
+     "text": "They take in carbon dioxide from the air and water from the roots.",
+     "priority": 1,
+     "visual": {
+      "shot": "close",
+      "subject": "plant roots spreading through dark moist soil",
+      "setting": "cross section of soil",
+      "lighting": "soft side light",
+      "motion": "roots slowly grow"
+     }
+    },
+    {
+     "text": "Light energy splits water molecules, and oxygen is released.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "tiny oxygen bubbles rising from an underwater plant leaf",
+      "setting": "clear aquarium water",
+      "lighting": "bright light from above",
+      "motion": "bubbles rise steadily"
+     }
+    },
+    {
+     "text": "The carbon becomes sugar that feeds the plant.",
+     "priority": 2,
+     "visual": {
+      "shot": "medium",
+      "subject": "a young green plant growing toward a sunny window",
+      "setting": "indoor windowsill",
+      "lighting": "warm morning light",
+      "motion": "the plant leans slowly toward the light"
+     }
+    },
+    {
+     "text": "So every breath depends on light caught by leaves.",
+     "priority": 3,
+     "visual": {
+      "shot": "wide",
+      "subject": "a meadow of tall grass under a bright sky",
+      "setting": "open meadow",
+      "lighting": "golden sunlight",
+      "motion": "grass ripples in the wind"
+     }
+    }
+   ]
+  },
+  "Microwave Ovens": {
+   "title": "How does a microwave oven heat food?",
+   "category_id": "28",
+   "hashtags": [
+    "#Shorts",
+    "#Science",
+    "#Physics",
+    "#Technology"
+   ],
+   "claims": [
+    "Microwave ovens produce electromagnetic waves at about 2.45 gigahertz.",
+    "The oscillating field makes polar water molecules rotate back and forth.",
+    "This motion turns into heat in the food (dielectric heating); metal walls keep the waves inside."
+   ],
+   "facts": [
+    "Microwave ovens produce electromagnetic waves at about 2.45 gigahertz.",
+    "The oscillating field makes polar water molecules rotate back and forth.",
+    "This motion turns into heat in the food (dielectric heating); metal walls keep the waves inside."
+   ],
+   "source_candidates": [
+    "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation"
+   ],
+   "hook": "A microwave does not heat food from the inside out.",
+   "closing": "It heats food by making water molecules wiggle.",
+   "beats": [
+    {
+     "text": "A microwave oven heats food by making water molecules wiggle.",
+     "priority": 1,
+     "visual": {
+      "shot": "close",
+      "subject": "a bowl of soup rotating inside a lit microwave oven",
+      "setting": "modern kitchen",
+      "lighting": "warm interior light",
+      "motion": "the plate turns slowly"
+     }
+    },
+    {
+     "text": "Inside, a device called a magnetron creates invisible microwaves.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "the copper and metal parts of an electronic component on a workbench",
+      "setting": "dark electronics lab",
+      "lighting": "cool blue rim light",
+      "motion": "the camera slides past the component"
+     }
+    },
+    {
+     "text": "Water molecules have a positive end and a negative end.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "glistening water droplets on a cold surface catching light",
+      "setting": "dark background",
+      "lighting": "crisp highlights",
+      "motion": "droplets tremble slightly"
+     }
+    },
+    {
+     "text": "The waves flip billions of times a second, and molecules twist to follow them.",
+     "priority": 1,
+     "visual": {
+      "shot": "close",
+      "subject": "steam beginning to rise from a bowl of hot vegetables",
+      "setting": "dark kitchen",
+      "lighting": "warm light from the side",
+      "motion": "steam curls upward"
+     }
+    },
+    {
+     "text": "That jostling turns into heat that spreads through the food.",
+     "priority": 2,
+     "visual": {
+      "shot": "medium",
+      "subject": "a steaming plate of food just taken out of the oven",
+      "setting": "kitchen counter",
+      "lighting": "soft warm light",
+      "motion": "steam rises steadily"
+     }
+    },
+    {
+     "text": "The metal mesh in the door keeps the waves inside.",
+     "priority": 3,
+     "visual": {
+      "shot": "macro",
+      "subject": "the perforated metal mesh of an oven door with light behind it",
+      "setting": "kitchen",
+      "lighting": "glowing interior light",
+      "motion": "the camera slowly focuses on the mesh"
+     }
+    }
+   ]
+  },
+  "Fireflies": {
+   "title": "How do fireflies glow?",
+   "category_id": "28",
+   "hashtags": [
+    "#Shorts",
+    "#Science",
+    "#Nature",
+    "#Insects"
+   ],
+   "claims": [
+    "Fireflies produce light through bioluminescence.",
+    "The enzyme luciferase oxidizes luciferin, using oxygen and ATP, emitting light.",
+    "The reaction releases very little heat (cold light), and flash patterns are used to attract mates."
+   ],
+   "facts": [
+    "Fireflies produce light through bioluminescence.",
+    "The enzyme luciferase oxidizes luciferin, using oxygen and ATP, emitting light.",
+    "The reaction releases very little heat (cold light), and flash patterns are used to attract mates."
+   ],
+   "source_candidates": [
+    "https://www.nps.gov/grsm/learn/nature/fireflies.htm"
+   ],
+   "hook": "Fireflies make light without making much heat.",
+   "closing": "A firefly flash is a tiny chemical message in the dark.",
+   "beats": [
+    {
+     "text": "A firefly makes light without making much heat.",
+     "priority": 1,
+     "visual": {
+      "shot": "wide",
+      "subject": "hundreds of fireflies glowing over a dark meadow at twilight",
+      "setting": "forest meadow at dusk",
+      "lighting": "deep blue twilight with tiny yellow lights",
+      "motion": "lights blink and drift slowly"
+     }
+    },
+    {
+     "text": "The glow comes from a chemical reaction in its tail.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "a firefly on a leaf with its abdomen glowing yellow-green",
+      "setting": "dark garden",
+      "lighting": "its own soft glow",
+      "motion": "the glow pulses slowly"
+     }
+    },
+    {
+     "text": "A molecule called luciferin reacts with oxygen, helped by an enzyme called luciferase.",
+     "priority": 1,
+     "visual": {
+      "shot": "macro",
+      "subject": "a soft glowing green liquid swirling in a glass vial",
+      "setting": "dark laboratory",
+      "lighting": "green glow",
+      "motion": "the liquid swirls gently"
+     }
+    },
+    {
+     "text": "The reaction gives off very little heat, so it is called cold light.",
+     "priority": 1,
+     "visual": {
+      "shot": "close",
+      "subject": "a firefly glowing on a fingertip",
+      "setting": "night garden",
+      "lighting": "soft greenish glow",
+      "motion": "the firefly crawls slowly"
+     }
+    },
+    {
+     "text": "Each species flashes its own pattern to find a mate.",
+     "priority": 2,
+     "visual": {
+      "shot": "wide",
+      "subject": "fireflies flashing in rhythm among tall trees",
+      "setting": "forest at night",
+      "lighting": "scattered glowing points",
+      "motion": "the flashes ripple through the forest"
+     }
+    },
+    {
+     "text": "So every blink is a message in the dark.",
+     "priority": 3,
+     "visual": {
+      "shot": "medium",
+      "subject": "a single firefly flying over a quiet pond at night",
+      "setting": "pond with reeds",
+      "lighting": "faint moonlight",
+      "motion": "the firefly drifts over the water"
+     }
+    }
+   ]
+  }
+ }
+}

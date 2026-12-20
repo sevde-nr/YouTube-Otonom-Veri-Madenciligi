@@ -1,9 +1,46 @@
-﻿{
-    "schema_version":  null,
-    "status":  null,
-    "note":  null,
-    "thresholds":  null,
-    "calibration":  null,
-    "image_precheck":  null,
-    "calibration_2026_12_16":  null
+{
+  "schema_version": 1,
+  "status": "heuristic_partially_checked",
+  "note": "Esikler 36x64 gri olcekte 0-255 piksel farklaridir. Gercek LTX/Wan kliplerinde olculup ayarlanacak; insan gorsel onayi zorunlu kalir.",
+  "thresholds": {
+    "min_duration_ratio": 0.95,
+    "luma_min": 18,
+    "luma_max": 240,
+    "contrast_min": 6.0,
+    "motion_min": 0.25,
+    "motion_max": 30.0,
+    "freeze_eps": 0.05,
+    "frozen_ratio_max": 0.5,
+    "spike_factor": 6.0,
+    "spike_abs": 12.0,
+    "spikes_max": 2,
+    "duplicate_distance_min": 15.0,
+    "dark_subject_area_min": 0.04,
+    "dark_subject_luma_min": 120,
+    "input_luma_drift_max": 20
+  },
+  "calibration": {
+    "date": "2026-12-15",
+    "clips": 12,
+    "source": "eski proje experiments/ ve motion_clips/ (LTX 2B, Wan); salt okunur olculdu",
+    "result": "12/12 gercek klip gecti (yanlis red yok). Gercek hareket ortalamasi 0.52-3.30, kontrast 40-69. Farkli sahneler arasi imza mesafesi 43-111; ayni goruntuden farkli seed/adim 9.27.",
+    "limit": "Gercek hatali klip ornegi yok; red tarafi yalniz sentetik (statik, siyah, titreme) kliplerle dogrulandi."
+  },
+  "image_precheck": {
+    "dark_pixel_level": 20,
+    "dark_background_ratio": 0.5,
+    "subject_area_min": 0.03,
+    "dark_ratio_max": 0.95,
+    "luma_min": 25,
+    "luma_max": 235,
+    "contrast_min": 12
+  },
+  "calibration_2026_12_16": {
+    "source": "Ilk Ay evreleri isi: 7 gercek FLUX gorseli + 20 gercek LTX klibi (Windows), kullanici gorsel degerlendirmesiyle; Linux VM uzerinde salt okunur olculdu.",
+    "image_precheck": "Karanlik arka planli gorsellerde nesne alani: sahne1 0.010, sahne4 0.005, sahne7 0.003 (kullanici: nesne kucuk/hatali) -> red; sahne2 0.074, sahne3 0.080, sahne6 0.050, sahne5 0.165 -> gecer.",
+    "input_luma_drift_max": "Kaynak gorsele gore klip ortalama luma farki: sahne1 ~42, sahne4 ~42 (kullanici: arka plan asiri parlaklasiyor) -> red; sahne2 ~6.6, sahne5 ~1.4 -> gecer. Yeni, daha siki kontrol.",
+    "dark_subject": "Global luma_min yerine yalniz buyuk (alan>=0.04, her karede) ve parlak (>=120) nesne varsa karanlik kompozisyon kabul edilir; hareket/donma/titreme/isik sapmasi esikleri degismedi.",
+    "limit": "Kucuk orneklem; esikler sezgisel. Insan gorsel onayi zorunlu."
+  },
+  "_ornek_notu": "Guvenli ornek yapilandirma: kimlik/onay alanlari maskelenmis, API toplama ve yukleme kapali. Gercek kullanimda config/scene_qa.json olarak kopyalanip yerel onaylarla doldurulur."
 }

@@ -1,8 +1,85 @@
-﻿{
-    "schema_version":  null,
-    "note":  null,
-    "scenes":  null,
-    "flux":  null,
-    "ltx":  null,
-    "estimate_seconds":  null
+{
+  "schema_version": 1,
+  "note": "Kontrollu kalite deneyi: her varyant temel ayardan TEK etkeni degistirir (tam faktoriyel yok). Yalniz kurulu FLUX Q3 GGUF ve LTX 2B 0.9.6 distilled. Ciktilar outputs/quality_lab/ altina yazilir, yuklenmez; uretim ayarlari degismez.",
+  "scenes": [
+    {
+      "topic": "Rainbows",
+      "beat": 0,
+      "why": "genis manzara, atmosfer"
+    },
+    {
+      "topic": "Honey",
+      "beat": 3,
+      "why": "makro detay, hizli hareket (kanat)"
+    },
+    {
+      "topic": "Floating Ice",
+      "beat": 3,
+      "why": "orta plan, su yuzeyi, yavas hareket"
+    }
+  ],
+  "flux": {
+    "variants": [
+      {
+        "id": "flux_576x1024",
+        "width": 576,
+        "height": 1024,
+        "note": "temel (mevcut uretim)"
+      },
+      {
+        "id": "flux_720x1280",
+        "width": 720,
+        "height": 1280
+      }
+    ]
+  },
+  "ltx": {
+    "source_image_variant": "flux_576x1024",
+    "base": {
+      "width": 576,
+      "height": 1024,
+      "frames": 81,
+      "fps": 16,
+      "steps": 8,
+      "cfg": 1.0
+    },
+    "variants": [
+      {
+        "id": "ltx_s8",
+        "note": "temel (mevcut uretim)"
+      },
+      {
+        "id": "ltx_s12",
+        "steps": 12
+      },
+      {
+        "id": "ltx_s16",
+        "steps": 16
+      },
+      {
+        "id": "ltx_704x1248",
+        "width": 704,
+        "height": 1248,
+        "source": "flux_720x1280",
+        "note": "cozunurluk; kaynak 720x1280 FLUX"
+      },
+      {
+        "id": "ltx_24fps",
+        "fps": 24,
+        "frames": 121,
+        "note": "ayni ~5 sn icin 121 kare"
+      }
+    ]
+  },
+  "estimate_seconds": {
+    "flux_576x1024": 45,
+    "flux_720x1280": 70,
+    "ltx_s8": 45,
+    "ltx_s12": 65,
+    "ltx_s16": 85,
+    "ltx_704x1248": 80,
+    "ltx_24fps": 70,
+    "note": "TAHMIN: 576x1024/8 adim icin eski olcum ~40 sn ve 16 Ara uretimi; digerleri adim/piksel/kare oranindan. Olculmedi."
+  },
+  "_ornek_notu": "Guvenli ornek yapilandirma: kimlik/onay alanlari maskelenmis, API toplama ve yukleme kapali. Gercek kullanimda config/quality_experiments.json olarak kopyalanip yerel onaylarla doldurulur."
 }

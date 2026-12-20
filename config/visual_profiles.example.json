@@ -1,6 +1,53 @@
-﻿{
-    "schema_version":  null,
-    "active":  null,
-    "note":  null,
-    "profiles":  null
+{
+  "schema_version": 1,
+  "active": "baseline_v1",
+  "note": "Gorsel profil: renk duzeni (tum sahnelere ayni), altyazi stili/guvenli alan, 1080x1920 disa aktarma, prosedurel kalite. Aktif profil yalniz kullanici onizlemeyi onaylayinca degisir (`auto_shorts.py visual-profile --activate`). baseline_v1 = mevcut uretimin birebir ayni ayarlari.",
+  "profiles": {
+    "baseline_v1": {
+      "status": "active_production",
+      "grade": null,
+      "captions": {
+        "FontName": "Arial",
+        "FontSize": 14,
+        "Bold": 1,
+        "PrimaryColour": "&H00FFFFFF",
+        "OutlineColour": "&H00000000",
+        "BorderStyle": 1,
+        "Outline": 2,
+        "Shadow": 1,
+        "Alignment": 2,
+        "MarginV": 82
+      },
+      "export_1080x1920": false,
+      "procedural": {}
+    },
+    "cinematic_v2": {
+      "status": "candidate (dogrulanmadi)",
+      "grade": "eq=contrast=1.06:saturation=0.92:gamma=0.98,colorbalance=rs=0.015:bs=-0.02:rh=0.02:bh=-0.025,vignette=angle=PI/6,noise=alls=3:allf=t",
+      "grade_note": "Tum sahnelere (FLUX/LTX/prosedurel) ayni hafif belgesel renk duzeni: biraz kontrast, dusuk doygunluk, sicak vurgu/soguk golge, hafif vinyet ve ince film greni. Sahneleri ortak tona yaklastirir; detay eklemez.",
+      "captions": {
+        "FontName": "Arial",
+        "FontSize": 13,
+        "Bold": 1,
+        "PrimaryColour": "&H00FFFFFF",
+        "OutlineColour": "&H00101010",
+        "BackColour": "&H64000000",
+        "BorderStyle": 1,
+        "Outline": 1.8,
+        "Shadow": 1,
+        "Spacing": 0.3,
+        "Alignment": 2,
+        "MarginL": 24,
+        "MarginR": 40,
+        "MarginV": 72
+      },
+      "captions_note": "Shorts arayuzu: alttaki baslik/kanal alani ve sagdaki butonlar icin alt ~%25 ve sag kenar bos birakilir; en fazla 2 satir (mevcut SRT bolucu).",
+      "export_1080x1920": true,
+      "procedural": {
+        "supersample": 2,
+        "surface_detail": true
+      }
+    }
+  },
+  "_ornek_notu": "Guvenli ornek yapilandirma: kimlik/onay alanlari maskelenmis, API toplama ve yukleme kapali. Gercek kullanimda config/visual_profiles.json olarak kopyalanip yerel onaylarla doldurulur."
 }

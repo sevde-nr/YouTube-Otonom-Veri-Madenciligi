@@ -1,11 +1,17 @@
-﻿{
-    "schema_version":  null,
-    "topics":  null,
-    "duration_bands":  null,
-    "model_prior_strength":  null,
-    "own_channel_feedback_allowed":  null,
-    "min_own_outcomes":  null,
-    "note":  null,
-    "learned_mode":  null,
-    "learned_mode_note":  null
+{
+  "schema_version": 1,
+  "topics": null,
+  "duration_bands": [
+    "16-30",
+    "31-45",
+    "46-60",
+    "1-15"
+  ],
+  "model_prior_strength": 10,
+  "own_channel_feedback_allowed": false,
+  "min_own_outcomes": 8,
+  "note": "topics=null: 10_script_generation BRIEFS konularinin tamami. Sure bandi sabit degil; karar motoru secer. Kendi kanal geri bildirimi politika degerlendirmesi bitene kadar kapali.",
+  "learned_mode": "shadow",
+  "learned_mode_note": "off | shadow | learned_experimental. learned_experimental: icerik/sure ogrenen modelden (deneysel, model_reliable=false), hata/temsil yoksa sezgisel yedek. Kabul kriterleri degismedi.",
+  "_ornek_notu": "Guvenli ornek yapilandirma: kimlik/onay alanlari maskelenmis, API toplama ve yukleme kapali. Gercek kullanimda config/decision.json olarak kopyalanip yerel onaylarla doldurulur."
 }

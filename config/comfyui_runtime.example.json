@@ -1,18 +1,22 @@
-﻿{
-    "schema_version":  null,
-    "note":  null,
-    "server":  null,
-    "launch_mode":  null,
-    "install_dir":  null,
-    "python":  null,
-    "main_py":  null,
-    "extra_model_paths_config":  null,
-    "models_root":  null,
-    "models_root_note":  null,
-    "desktop_exe":  null,
-    "ready_timeout_seconds":  null,
-    "models_grace_seconds":  null,
-    "poll_seconds":  null,
-    "close_after_run":  null,
-    "required_workflows":  null
+{
+  "schema_version": 1,
+  "note": "Otonom uretimde ComfyUI yonetimi. Kurulum/indirme yapilmaz; yalniz mevcut kurulum baslatilir. Yollar bos ise install_dir altinda aranir; `python auto_shorts.py comfyui-check` ne bulundugunu gosterir.",
+  "server": "http://127.0.0.1:8188",
+  "launch_mode": "auto",
+  "install_dir": "D:\\Comfy-Desktop\\ComfyUI-Installs\\ComfyUI\\ComfyUI",
+  "python": null,
+  "main_py": null,
+  "extra_model_paths_config": null,
+  "models_root": "D:\\Comfy-Desktop\\ComfyUI-Shared\\models",
+  "models_root_note": "extra_model_paths dosyasi bulunamazsa, ComfyUI bu proje tarafindan baslatilirken mevcut paylasilan model klasoru icin outputs/automation/comfyui_extra_model_paths.yaml uretilir ve --extra-model-paths-config ile verilir (kopyalama/indirme yok). Modeller /object_info ile dogrulanir; gorunmezse models_grace_seconds sonra hata.",
+  "desktop_exe": null,
+  "ready_timeout_seconds": 420,
+  "models_grace_seconds": 90,
+  "poll_seconds": 5,
+  "close_after_run": true,
+  "required_workflows": [
+    "workflows/flux_schnell_t2i.json",
+    "workflows/ltx_i2v_576x1024.json"
+  ],
+  "_ornek_notu": "Guvenli ornek yapilandirma: kimlik/onay alanlari maskelenmis, API toplama ve yukleme kapali. Gercek kullanimda config/comfyui_runtime.json olarak kopyalanip yerel onaylarla doldurulur."
 }
